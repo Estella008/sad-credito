@@ -1,0 +1,13 @@
+caso,limite,idade,meses_com_atraso,valor_fatura,valor_pago,escolaridade,status_ultimo_pagamento,resposta_real
+1,100000,41,0,7432,1633,3,-1,Inadimplente
+2,160000,23,0,77947,4000,1,0,Inadimplente
+3,290000,30,2,792,264,2,-1,Pagou
+4,100000,31,6,84886,4100,1,2,Inadimplente
+5,240000,33,0,9187,5005,1,-2,Pagou
+6,10000,36,0,3671,1500,3,-1,Pagou
+7,130000,40,0,133559,5400,2,0,Pagou
+8,327680,42,0,344011,11219,3,0,Inadimplente
+9,200000,32,0,11494,9139,1,-1,Pagou
+10,20000,24,5,19915,600,2,-1,Inadimplente
+11,300000,32,0,170379,6600,2,0,Pagou
+12,160000,47,2,1857,0,2,-1,Inadimplente

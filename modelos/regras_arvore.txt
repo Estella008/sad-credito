@@ -1,0 +1,130 @@
+|--- meses_com_atraso <= 0.5
+|   |--- valor_pago <= 1928.5
+|   |   |--- valor_fatura <= 529.5
+|   |   |   |--- idade <= 32.5
+|   |   |   |   |--- valor_fatura <= 102.5
+|   |   |   |   |   |--- PAGOU
+|   |   |   |   |--- valor_fatura >  102.5
+|   |   |   |   |   |--- PAGOU
+|   |   |   |--- idade >  32.5
+|   |   |   |   |--- valor_pago <= 22.0
+|   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |--- valor_pago >  22.0
+|   |   |   |   |   |--- valor_fatura <= 325.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- valor_fatura >  325.5
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |--- valor_fatura >  529.5
+|   |   |   |--- limite <= 65000.0
+|   |   |   |   |--- escolaridade_2 <= 0.5
+|   |   |   |   |   |--- valor_pago <= 1176.5
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |   |--- valor_pago >  1176.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |--- escolaridade_2 >  0.5
+|   |   |   |   |   |--- valor_fatura <= 8076.5
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |   |--- valor_fatura >  8076.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |--- limite >  65000.0
+|   |   |   |   |--- valor_fatura <= 6870.5
+|   |   |   |   |   |--- limite <= 195000.0
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- limite >  195000.0
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |--- valor_fatura >  6870.5
+|   |   |   |   |   |--- idade <= 35.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- idade >  35.5
+|   |   |   |   |   |   |--- PAGOU
+|   |--- valor_pago >  1928.5
+|   |   |--- limite <= 75000.0
+|   |   |   |--- limite <= 45000.0
+|   |   |   |   |--- valor_pago <= 2212.0
+|   |   |   |   |   |--- PAGOU
+|   |   |   |   |--- valor_pago >  2212.0
+|   |   |   |   |   |--- PAGOU
+|   |   |   |--- limite >  45000.0
+|   |   |   |   |--- valor_fatura <= 44839.5
+|   |   |   |   |   |--- valor_fatura <= 17076.0
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- valor_fatura >  17076.0
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |--- valor_fatura >  44839.5
+|   |   |   |   |   |--- escolaridade_2 <= 0.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- escolaridade_2 >  0.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |--- limite >  75000.0
+|   |   |   |--- valor_fatura <= 198858.5
+|   |   |   |   |--- limite <= 245000.0
+|   |   |   |   |   |--- valor_fatura <= 3815.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- valor_fatura >  3815.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |--- limite >  245000.0
+|   |   |   |   |   |--- valor_fatura <= 6708.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- valor_fatura >  6708.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |--- valor_fatura >  198858.5
+|   |   |   |   |--- valor_fatura <= 296952.5
+|   |   |   |   |   |--- valor_pago <= 9477.0
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- valor_pago >  9477.0
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |--- valor_fatura >  296952.5
+|   |   |   |   |   |--- PAGOU
+|--- meses_com_atraso >  0.5
+|   |--- status_ultimo_pagamento_2 <= 0.5
+|   |   |--- meses_com_atraso <= 2.5
+|   |   |   |--- valor_pago <= 3000.5
+|   |   |   |   |--- meses_com_atraso <= 1.5
+|   |   |   |   |   |--- valor_fatura <= 16385.5
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |   |--- valor_fatura >  16385.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |--- meses_com_atraso >  1.5
+|   |   |   |   |   |--- limite <= 165000.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |   |--- limite >  165000.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |--- valor_pago >  3000.5
+|   |   |   |   |--- limite <= 205000.0
+|   |   |   |   |   |--- valor_fatura <= 87575.5
+|   |   |   |   |   |   |--- PAGOU
+|   |   |   |   |   |--- valor_fatura >  87575.5
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |--- limite >  205000.0
+|   |   |   |   |   |--- PAGOU
+|   |   |--- meses_com_atraso >  2.5
+|   |   |   |--- status_ultimo_pagamento_3 <= 0.5
+|   |   |   |   |--- meses_com_atraso <= 3.5
+|   |   |   |   |   |--- limite <= 105000.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |   |--- limite >  105000.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |--- meses_com_atraso >  3.5
+|   |   |   |   |   |--- limite <= 75000.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |   |--- limite >  75000.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |--- status_ultimo_pagamento_3 >  0.5
+|   |   |   |   |--- INADIMPLENTE
+|   |--- status_ultimo_pagamento_2 >  0.5
+|   |   |--- valor_fatura <= 2491.0
+|   |   |   |--- INADIMPLENTE
+|   |   |--- valor_fatura >  2491.0
+|   |   |   |--- valor_pago <= 5508.0
+|   |   |   |   |--- meses_com_atraso <= 3.5
+|   |   |   |   |   |--- valor_fatura <= 22471.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |   |--- valor_fatura >  22471.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |--- meses_com_atraso >  3.5
+|   |   |   |   |   |--- limite <= 55000.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |   |   |--- limite >  55000.0
+|   |   |   |   |   |   |--- INADIMPLENTE
+|   |   |   |--- valor_pago >  5508.0
+|   |   |   |   |--- INADIMPLENTE
